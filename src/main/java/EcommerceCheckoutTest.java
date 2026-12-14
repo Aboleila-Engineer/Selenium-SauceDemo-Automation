@@ -29,8 +29,8 @@ public class EcommerceCheckoutTest {
         Thread.sleep(1000);
 
         // 6. كتابة بيانات الشحن
-        driver.findElement(By.id("first-name")).sendKeys("Saad-fakry");
-        driver.findElement(By.id("last-name")).sendKeys("Ahmed");
+        driver.findElement(By.id("first-name")).sendKeys("Saad-fakry-saad");
+        driver.findElement(By.id("last-name")).sendKeys("Ahmed-said-abo_leila");
         driver.findElement(By.id("postal-code")).sendKeys("82511");
         driver.findElement(By.id("continue")).click();
         Thread.sleep(1000);
