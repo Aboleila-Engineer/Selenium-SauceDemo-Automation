@@ -14,7 +14,7 @@ public class EcommerceCheckoutTest {
         driver.findElement(By.id("user-name")).sendKeys("standard_user");
         driver.findElement(By.id("password")).sendKeys("secret_sauce");
         driver.findElement(By.id("login-button")).click();
-        Thread.sleep(1000); // استراحة ثانية عشان تشوف الخطوات بعينك
+        Thread.sleep(1000);
 
         // 3. إضافة أول منتج للسلة
         driver.findElement(By.id("add-to-cart-sauce-labs-backpack")).click();
@@ -29,7 +29,7 @@ public class EcommerceCheckoutTest {
         Thread.sleep(1000);
 
         // 6. كتابة بيانات الشحن
-        driver.findElement(By.id("first-name")).sendKeys("Saad");
+        driver.findElement(By.id("first-name")).sendKeys("Saad-fakry");
         driver.findElement(By.id("last-name")).sendKeys("Ahmed");
         driver.findElement(By.id("postal-code")).sendKeys("82511");
         driver.findElement(By.id("continue")).click();
